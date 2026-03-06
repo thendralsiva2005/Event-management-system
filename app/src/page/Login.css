@@ -1,8 +1,8 @@
 .login-container {
   height: 100vh;
   display: flex;
-  justify-content: center;   /* horizontal center */
-  align-items: center;       /* vertical center */
+  justify-content: center;
+  align-items: center;
   background-color: #f4f4f4;
 }
 
@@ -11,7 +11,7 @@
   padding: 30px;
   width: 300px;
   border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   text-align: center;
 }
 
